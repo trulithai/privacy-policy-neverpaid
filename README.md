@@ -24,3 +24,19 @@ Open:
    - **Start Command**: `npm start`
 4. Render will provide the `PORT` env var automatically.
 5. Use the service URL in your Google Cloud OAuth consent screen as the privacy policy URL.
+
+## Updating the policy under source control
+
+1. Edit `privacy-policy.html` for policy text changes.
+2. If you want the root page to redirect differently, edit `index.html`.
+3. Commit your changes in this repo:
+
+```bash
+git add privacy-policy.html index.html README.md
+git commit -m "Update privacy policy"
+git push
+```
+
+4. If Render is connected to this GitHub repo, it will redeploy automatically after the push.
+
+If you change the legal entity name, support email, or mailing address, update the matching text inside `privacy-policy.html` before you push.
