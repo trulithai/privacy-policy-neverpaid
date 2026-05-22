@@ -13,6 +13,7 @@ Open:
 
 - `http://localhost:3000/`
 - `http://localhost:3000/privacy`
+- `http://localhost:3000/terms-of-service`
 - `http://localhost:3000/privacy-policy`
 
 ## Render deployment
@@ -27,16 +28,17 @@ Open:
 
 ## Updating the policy under source control
 
-1. Edit `privacy-policy.html` for policy text changes.
-2. If you want the root page to redirect differently, edit `index.html`.
-3. Commit your changes in this repo:
+1. Edit `privacy-policy.html` for privacy text changes.
+2. Edit `terms-of-service.html` for terms text changes.
+3. If you want the root page to change, edit `index.html`.
+4. Commit your changes in this repo:
 
 ```bash
-git add privacy-policy.html index.html README.md
-git commit -m "Update privacy policy"
+git add privacy-policy.html terms-of-service.html index.html README.md
+git commit -m "Update policies"
 git push
 ```
 
-4. If Render is connected to this GitHub repo, it will redeploy automatically after the push.
+5. If Render is connected to this GitHub repo, it will redeploy automatically after the push.
 
-If you change the legal entity name, support email, or mailing address, update the matching text inside `privacy-policy.html` before you push.
+If you change the legal entity name, support email, or mailing address, update the matching text inside both policy files before you push.
